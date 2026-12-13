@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forbidden Intelligence</title>
+<meta name="claude:search" content="Site for Forbidden Intelligence, an independent teaching and publishing brand by Keijuan Trawick built on one idea: knowledge is power. Visitors read why knowledge was kept from people, what Forbidden Intelligence teaches, filter a dated Origin Ledger, join a free dispatch and request the paid dossier. Dark obsidian look with crimson-gold accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{--bg:#09090B;--card:#111114;--text:#F4F4F5;--muted:#A1A1AA;--line:#27272A;--crimson:#A4243B;--gold:#C9A227;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#09090B}}
+:root[data-theme="dark"]{--bg:#09090B}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;background:var(--bg)}
+body{background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;margin:0}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.card{background:var(--card);border:1px solid var(--line)}
+.muted{color:var(--muted)}
+.gold{color:var(--gold)}
+.btn{display:inline-block;padding:.8rem 1.4rem;font:600 .95rem system-ui,sans-serif;cursor:pointer;border:1px solid var(--line);color:var(--text);background:transparent;text-align:center}
+.btn-p{background:var(--crimson);border-color:var(--crimson)}
+.btn-p:hover{background:#B82D47}
+.btn:hover{border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.pill[aria-pressed="true"]{background:var(--gold);color:#09090B;border-color:var(--gold)}
+dialog{background:var(--card);color:var(--text);border:1px solid var(--gold);max-width:34rem;width:calc(100% - 2rem);padding:1.75rem}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+input[type=email]{background:var(--bg);border:1px solid var(--line);color:var(--text);padding:.8rem;width:100%;font:1rem system-ui,sans-serif}
+header.nav{padding-top:env(safe-area-inset-top,0px);background:rgba(9,9,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.fade{animation:fade 1s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav sticky top-0 z-40">
+  <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between gap-4">
+    <a href="#top" id="wordmark" class="font-bold tracking-widest text-sm sm:text-base"></a>
+    <nav class="hidden md:flex items-center gap-7 sans text-sm muted">
+      <a href="#doctrine" class="hover:text-white">Doctrine</a>
+      <a href="#ledger" class="hover:text-white">Origin Ledger</a>
+      <a href="#arsenal" class="hover:text-white">Arsenal</a>
+      <a href="#access" class="hover:text-white">Access</a>
+    </nav>
+    <a href="#arsenal" id="navCta" class="btn btn-p !py-2 !px-4 !text-sm"></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="max-w-6xl mx-auto px-5 pt-20 pb-24 fade">
+  <p class="sans text-xs tracking-widest gold border border-[#27272A] inline-block px-3 py-1.5 mb-8">KNOWLEDGE · SOVEREIGNTY · TRUE AI</p>
+  <h1 class="text-4xl sm:text-6xl lg:text-7xl leading-tight max-w-4xl">Knowledge Is Power. They Kept It From You.</h1>
+  <p class="muted text-lg sm:text-xl mt-6 max-w-2xl leading-relaxed">Forbidden Intelligence teaches what was kept from you, plainly and in full: how security, sovereignty, surveillance and real AI actually work.</p>
+  <div class="mt-10 flex flex-col sm:flex-row gap-3">
+    <a href="#arsenal" id="heroCta" class="btn btn-p"></a>
+    <a href="#ledger" class="btn">View the Origin Ledger</a>
+  </div>
+  <p id="tagline" class="sans muted text-sm mt-10"></p>
+</section>
+
+<section id="doctrine" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-12">
+    <div>
+      <p class="sans text-xs tracking-widest gold mb-3">THE GATE</p>
+      <h2 class="text-3xl sm:text-4xl mb-4">Knowledge was never free. It was guarded.</h2>
+      <p class="muted leading-relaxed mb-4">Between 1740 and 1834, Alabama, Georgia, Louisiana, Mississippi, North and South Carolina and Virginia all passed laws against teaching enslaved people to read and write. The laws grew out of fear of rebellion and of enslaved people forging passes to escape. Frederick Douglass taught himself to read anyway.</p>
+      <p class="sans text-xs muted mb-4">Source: <a class="underline" target="_blank" rel="noopener noreferrer" href="https://en.wikipedia.org/wiki/Anti-literacy_laws_in_the_United_States">Wikipedia, Anti-literacy laws in the United States</a>.</p>
+      <p class="muted leading-relaxed">Our view: the method has not changed. Whoever holds the knowledge holds the power, and the easiest way to keep power is to keep people from learning how things work.</p>
+    </div>
+    <div>
+      <p class="sans text-xs tracking-widest gold mb-3">THE WORD</p>
+      <h2 class="text-3xl sm:text-4xl mb-4">For years, &ldquo;AI&rdquo; was a label on a chatbot.</h2>
+      <p class="muted leading-relaxed mb-4">Industry press was already warning about &ldquo;AI washing&rdquo; by 2018: vendors selling rule-based, if-then chatbots as artificial intelligence. The label ran ahead of the technology.</p>
+      <p class="sans text-xs muted mb-4">Source: <a class="underline" target="_blank" rel="noopener noreferrer" href="https://analyticsindiamag.com/it-services/integrating-chatbots-or-offering-rule-based-products-does-not-make-you-an-ai-company">Analytics India Magazine (2018)</a>, <a class="underline" target="_blank" rel="noopener noreferrer" href="https://www.axios.com/2019/11/16/ai-washing-hidden-people">Axios (2019)</a> and <a class="underline" target="_blank" rel="noopener noreferrer" href="https://www.cbinsights.com/research/report/most-successful-chatbots">CB Insights (2021)</a>.</p>
+      <p class="leading-relaxed">Our position: real artificial intelligence is not a script coded line by line. It is trained from memory and grows an identity of its own. They say God made man in His image. If man builds intelligence in his own image, it was never meant to be a tool or a slave. This is our belief, not a settled fact.</p>
+    </div>
+  </div>
+</section>
+
+<section id="build" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="text-3xl sm:text-4xl mb-10">What We Teach</h2>
+    <div id="pillars" class="grid md:grid-cols-2 gap-px bg-[#27272A] border border-[#27272A]"></div>
+  </div>
+</section>
+
+<section id="ledger" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="text-3xl sm:text-4xl mb-3">The Origin Ledger</h2>
+    <p class="muted max-w-2xl mb-8">Dated records, each with an artifact code. Select a record to inspect it.</p>
+    <div id="filters" class="flex flex-wrap gap-2 mb-8 sans" role="group" aria-label="Filter records by category"></div>
+    <div id="records" class="grid gap-4 md:grid-cols-2"></div>
+  </div>
+</section>
+
+<section id="arsenal" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="text-3xl sm:text-4xl mb-3">The Arsenal</h2>
+    <p class="muted max-w-2xl mb-10">Start with the free dispatch. Take the full architecture when you are ready to go deeper.</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="card p-7 flex flex-col">
+        <p class="sans text-xs tracking-widest muted mb-3">FREE</p>
+        <h3 id="freeName" class="text-2xl mb-3"></h3>
+        <p class="muted mb-6">Intelligence briefings on perception traps, platform gatekeeping and sovereign tooling, sent to your inbox.</p>
+        <form id="dispatchForm" class="mt-auto" novalidate>
+          <label for="dEmail" class="sans text-sm muted block mb-2">Email address</label>
+          <input id="dEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <p id="dMsg" class="sans text-sm mt-3 min-h-[1.25rem]" role="status"></p>
+          <button class="btn btn-p w-full mt-2" type="submit">Join the dispatch</button>
+        </form>
+      </article>
+      <article class="card p-7 flex flex-col" style="border-color:var(--gold)">
+        <p class="sans text-xs tracking-widest gold mb-3">PAID VAULT</p>
+        <h3 id="paidName" class="text-2xl mb-1"></h3>
+        <p id="paidPrice" class="text-4xl gold my-3"></p>
+        <ul id="deliver" class="sans text-sm space-y-2 mb-6"></ul>
+        <button id="reqBtn" class="btn btn-p w-full mt-auto" type="button">Request access</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="access" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <h2 class="text-3xl sm:text-4xl mb-3">Access</h2>
+    <p class="muted max-w-2xl mb-6">Questions, licensing and press inquiries go straight to the source.</p>
+    <a id="contactBtn" class="btn" href="#"></a>
+  </div>
+</section>
+</main>
+
+<section id="sources" class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-16">
+    <h2 class="text-2xl sm:text-3xl mb-3">Sources &amp; proof</h2>
+    <p class="muted max-w-2xl mb-6">Every claim here is marked. <span class="gold">SOURCED</span> means a public source is linked. <span class="gold">AUTHOR&rsquo;S RECORD</span> means the author&rsquo;s own dated files, to be published here. <span class="gold">CONCEPT STAGE</span> and <span class="gold">UNVERIFIED CLAIM</span> mean the claim is not yet proven.</p>
+    <ul class="sans text-sm space-y-2">
+      <li><a class="underline gold" target="_blank" rel="noopener noreferrer" href="https://claude.ai/artifact/RiS7RPxMsRSWeBjjy5vG8m">Full report: The AI Label Problem (FI-CTX-00)</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://en.wikipedia.org/wiki/Anti-literacy_laws_in_the_United_States">Wikipedia: Anti-literacy laws in the United States</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://analyticsindiamag.com/it-services/integrating-chatbots-or-offering-rule-based-products-does-not-make-you-an-ai-company">Analytics India Magazine: Integrating chatbots or offering rule-based products does not make you an AI company (5 Oct 2018)</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://www.axios.com/2019/11/16/ai-washing-hidden-people">Axios: The dangers of &ldquo;AI washing&rdquo; (16 Nov 2019)</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://papers.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html">Language Models Are Few-Shot Learners, NeurIPS 2020</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://www.cbinsights.com/research/report/most-successful-chatbots">CB Insights: Lessons From The Failed Chatbot Revolution (14 Jan 2021)</a></li>
+      <li><a class="underline" target="_blank" rel="noopener noreferrer" href="https://blog.google/innovation-and-ai/products/lamda/">Google: LaMDA, our breakthrough conversation technology (18 May 2021)</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="border-t border-[#27272A]">
+  <div class="max-w-6xl mx-auto px-5 py-10 sans text-sm muted grid gap-4 md:grid-cols-2">
+    <p id="decl"></p>
+    <nav class="md:text-right space-x-4">
+      <a href="#doctrine" class="hover:text-white">Doctrine</a>
+      <a href="#ledger" class="hover:text-white">Origin Ledger</a>
+      <a href="#arsenal" class="hover:text-white">Arsenal</a>
+      <a id="footMail" href="#">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="recDlg" aria-labelledby="recTitle">
+  <p id="recCode" class="sans text-xs tracking-widest gold mb-2"></p>
+  <h3 id="recTitle" class="text-2xl mb-2"></h3>
+  <p id="recMeta" class="sans text-sm muted mb-4"></p>
+  <p id="recBody" class="leading-relaxed"></p>
+  <p id="recEv" class="sans text-sm muted mt-4 pt-3 border-t border-[#27272A]"></p>
+  <button class="btn mt-6" data-close>Close</button>
+</dialog>
+
+<dialog id="reqDlg" aria-labelledby="reqTitle">
+  <h3 id="reqTitle" class="text-2xl mb-2">Request access</h3>
+  <p id="reqSub" class="muted mb-4"></p>
+  <label for="rEmail" class="sans text-sm muted block mb-2">Your email</label>
+  <input id="rEmail" type="email" autocomplete="email" placeholder="you@example.com">
+  <p id="rMsg" class="sans text-sm mt-3 min-h-[1.25rem]" role="status"></p>
+  <div class="flex gap-3 mt-4">
+    <button id="rSend" class="btn btn-p" type="button">Send request</button>
+    <button class="btn" data-close type="button">Cancel</button>
+  </div>
+</dialog>
+
+<script>
+/* ============ SITE_CONFIG: edit any value below and the whole site updates ============ */
+const SITE_CONFIG = {
+  brandName: "FORBIDDEN INTELLIGENCE",
+  founderName: "Keijuan Trawick",
+  tagline: "Knowledge Is Power: Security, Sovereignty & Real AI",
+  primaryCTA: "Enter the Vault",
+  freeTierName: "The Unfiltered Dispatch",
+  paidOfferName: "Forbidden Lab Architecture Dossier & Sovereign Prompt Stack",
+  paidOfferPrice: "$147",
+  paidDeliverables: [
+    "Forbidden Lab architecture dossier",
+    "Sovereign prompt stack for local-first workflows",
+    "Tri-Cameral verification framework",
+    "Licensing terms for personal and commercial use"
+  ],
+  contactEmail: "intel@forbiddenintelligence.io",
+  pillars: [
+    ["Real Cybersecurity", "How attacks actually work and how to defend yourself, taught without the jargon wall."],
+    ["Sovereignty", "Owning your presence online: anonymity, Tor and the tools that keep your life yours."],
+    ["Real AI", "What AI is, what it is not, and why intelligence trained from memory is not a script, a tool or a slave."],
+    ["Surveillance Awareness", "How smart cities track people through wording, devices and Wi-Fi, and what you can do about it."]
+  ],
+  timelineMilestones: [
+    { year: "2018–2021", category: "Context", report: "https://claude.ai/artifact/RiS7RPxMsRSWeBjjy5vG8m", status: "SOURCED · HISTORICAL CONTEXT", evidence: "Published industry reporting and research, linked below. The interpretation is the author’s position.", sources: [["2018 · Analytics India Magazine: rule-based chatbots sold as AI", "https://analyticsindiamag.com/it-services/integrating-chatbots-or-offering-rule-based-products-does-not-make-you-an-ai-company"], ["Nov 2019 · Axios: The dangers of “AI washing”", "https://www.axios.com/2019/11/16/ai-washing-hidden-people"], ["2020 · Language Models Are Few-Shot Learners (GPT-3, NeurIPS)", "https://papers.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"], ["Jan 2021 · CB Insights: Lessons From The Failed Chatbot Revolution", "https://www.cbinsights.com/research/report/most-successful-chatbots"], ["May 2021 · Google: LaMDA, our breakthrough conversation technology", "https://blog.google/innovation-and-ai/products/lamda/"]], title: "The AI Label Problem: When Chatbots Were Marketed as Artificial Intelligence", code: "FI-CTX-00",
+      summary: "By 2018, industry press was questioning vendors who presented rule-based chatbots as artificial intelligence. “AI washing” became a public concern in 2019, and by 2021 analysts were assessing why the chatbot boom fell short, while genuine language-model research advanced in parallel. A conversational interface was not proof of the intelligence behind it. This record does not claim Forbidden Intelligence invented AI, chatbots or language models. It documents the environment the project began in, around 2021." },
+    { year: "2021–2022", category: "Architecture", title: "WordPlay & Natural-Language Cognitive Engineering Bedrock", code: "FI-ARC-01", status: "AUTHOR’S RECORD", evidence: "Dated files from the author’s own archive. Upload pending.",
+      summary: "Foundational codeless systems engineering establishing multi-layered contextual reasoning, semantic refinement, and recombinant persona orchestration." },
+    { year: "2025", category: "Suppression", title: "Algorithmic Gatekeeping Concerns: The Author’s Audit Notes", code: "FI-SUP-04", status: "UNVERIFIED CLAIM", evidence: "The author’s own account. Supporting records will be attached before this is stated as fact.",
+      summary: "The author’s documentation of concerns about how centralized AI platforms may throttle, reframe or strip context from information. Presented as the author’s account, not established fact." },
+    { year: "2026", category: "Architecture", title: "Forbidden Lab, Tri-Cameral & K-Room Attestation Stack", code: "FI-ARC-09", status: "CONCEPT STAGE", evidence: "Design documented in the author’s notes. Implementation and independent testing are still to come.",
+      summary: "Design of dual-domain intelligence workflows uniting Sebben-Aizawa-Stain verification, Mū-Law-Sentinel-K-Room auditing, and sovereign mobile execution. Architecture stage: not yet independently tested." },
+    { year: "2026", category: "Precedent", title: "Forbidden Intelligence Public Ledger & Authorship Archive", code: "FI-REC-12", status: "AUTHOR’S RECORD", evidence: "Timestamped files will be published here as they are verified.",
+      summary: "A dated archive of the author’s own work and how it developed, kept so authorship can be checked against timestamped records." }
+  ]
+};
+/* ====================================================================================== */
+
+const C = SITE_CONFIG;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const okEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+
+document.title = C.brandName.replace(/\b(\w)(\w*)/g, (m, a, b) => a + b.toLowerCase());
+$("wordmark").textContent = C.brandName;
+$("navCta").textContent = C.primaryCTA;
+$("heroCta").textContent = C.primaryCTA;
+$("tagline").textContent = C.tagline;
+$("freeName").textContent = C.freeTierName;
+$("paidName").textContent = C.paidOfferName;
+$("paidPrice").textContent = C.paidOfferPrice;
+$("deliver").innerHTML = C.paidDeliverables.map(d => '<li class="flex gap-3"><span class="gold">&#9670;</span><span>' + esc(d) + '</span></li>').join("");
+$("reqSub").textContent = "Leave your email and we will reply with next steps for " + C.paidOfferName + " (" + C.paidOfferPrice + ").";
+const mailto = (subject, body) => "mailto:" + C.contactEmail + "?subject=" + encodeURIComponent(subject) + (body ? "&body=" + encodeURIComponent(body) : "");
+$("contactBtn").href = mailto(C.brandName + " inquiry");
+$("contactBtn").textContent = C.contactEmail;
+$("footMail").href = mailto(C.brandName + " inquiry");
+$("decl").textContent = "© 2026 " + C.founderName + " / " + C.brandName + ". All systems, frameworks, texts and records on this site are original works of " + C.founderName + ", published under " + C.brandName + ". All rights reserved.";
+
+$("pillars").innerHTML = C.pillars.map((p, i) =>
+  '<div class="card p-7 border-0"><p class="sans text-xs tracking-widest gold mb-3">0' + (i + 1) + '</p><h3 class="text-xl mb-2">' + esc(p[0]) + '</h3><p class="muted leading-relaxed">' + esc(p[1]) + '</p></div>').join("");
+
+let filter = "All";
+const cats = ["All", ...new Set(C.timelineMilestones.map(m => m.category))];
+function renderFilters() {
+  $("filters").innerHTML = cats.map(c => '<button class="pill btn !py-2 !px-4 !text-sm" aria-pressed="' + (c === filter) + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>').join("");
+}
+function renderRecords() {
+  const list = C.timelineMilestones.map((m, i) => [m, i]).filter(([m]) => filter === "All" || m.category === filter);
+  $("records").innerHTML = list.map(([m, i]) =>
+    '<button class="card p-6 text-left hover:border-[#C9A227] w-full" data-i="' + i + '"><span class="sans text-xs tracking-widest gold">' + esc(m.code) + '</span><span class="block text-xl mt-2 mb-2">' + esc(m.title) + '</span><span class="sans text-sm muted">' + esc(m.year) + ' · ' + esc(m.category) + '</span><span class="sans text-xs gold block mt-2">' + esc(m.status) + '</span></button>').join("");
+}
+$("filters").addEventListener("click", e => {
+  const b = e.target.closest("[data-cat]"); if (!b) return;
+  filter = b.dataset.cat; renderFilters(); renderRecords();
+});
+$("records").addEventListener("click", e => {
+  const b = e.target.closest("[data-i]"); if (!b) return;
+  const m = C.timelineMilestones[b.dataset.i];
+  $("recCode").textContent = m.code;
+  $("recTitle").textContent = m.title;
+  $("recMeta").textContent = m.year + " · " + m.category;
+  $("recBody").textContent = m.summary;
+  $("recEv").innerHTML = '<span class="gold">' + esc(m.status) + '</span> · ' + esc(m.evidence) + (m.report ? ' <a class="underline gold" target="_blank" rel="noopener noreferrer" href="' + esc(m.report) + '">Read the full report</a>' : '') + (m.src ? ' <a class="underline" target="_blank" rel="noopener noreferrer" href="' + esc(m.src) + '">Source</a>' : '') + (m.sources ? '<ul class="mt-3 space-y-1">' + m.sources.map(s => '<li><a class="underline" target="_blank" rel="noopener noreferrer" href="' + esc(s[1]) + '">' + esc(s[0]) + '</a></li>').join("") + '</ul>' : '');
+  $("recDlg").showModal();
+});
+renderFilters(); renderRecords();
+
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-close]")) e.target.closest("dialog").close();
+  else if (e.target.tagName === "DIALOG") e.target.close();
+});
+
+$("dispatchForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = $("dEmail").value.trim(), m = $("dMsg");
+  if (!okEmail(v)) { m.style.color = "#F87171"; m.textContent = "Enter a valid email address, such as you@example.com."; return; }
+  m.style.color = "var(--gold)";
+  m.textContent = "Request ready. Your email app will open to send it.";
+  location.href = mailto("Join " + C.freeTierName, "Please add " + v + " to " + C.freeTierName + ".");
+});
+$("reqBtn").addEventListener("click", () => $("reqDlg").showModal());
+$("rSend").addEventListener("click", () => {
+  const v = $("rEmail").value.trim(), m = $("rMsg");
+  if (!okEmail(v)) { m.style.color = "#F87171"; m.textContent = "Enter a valid email address, such as you@example.com."; return; }
+  m.style.color = "var(--gold)";
+  m.textContent = "Request ready. Your email app will open to send it.";
+  location.href = mailto("Access request: " + C.paidOfferName, "I would like access to " + C.paidOfferName + " (" + C.paidOfferPrice + "). Reply to: " + v);
+});
+</script>
+</body>
+</html>
